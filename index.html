@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+    <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For Kajukaltiiiii 💗</title>
+    <style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#ffe9ef,#f5d7e8,#e9dcf7);color:#60334b;font-family:Georgia,serif}main{width:min(760px,92vw);margin:auto;padding:75px 0 35px}.panel{display:none;min-height:78vh;align-items:center;justify-content:center;text-align:center}.panel.active{display:flex;animation:in .6s}.inner{width:100%;padding:clamp(22px,5vw,45px);border:1px solid #fff9;border-radius:28px;background:#fff9;box-shadow:0 18px 55px #9b587522}h1{font-size:clamp(2.3rem,7vw,4.5rem);color:#a3436c}h2{font-size:clamp(1.8rem,5vw,3rem);color:#a3436c}p{font-size:1.15rem;line-height:1.7}.eyebrow{font:12px Arial;letter-spacing:.2em;text-transform:uppercase;color:#a85c7b}.btn{border:0;border-radius:25px;padding:13px 22px;margin:8px;background:#b94f78;color:white;cursor:pointer}.back{background:white;color:#a3436c;border:1px solid #e9b5c9}.cake{font-size:7rem}.flame{display:inline-block;animation:flicker .6s infinite alternate}.blown .flame{opacity:0}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}.photo{background:#f4dce6;border:5px solid white;border-radius:16px;min-height:220px;overflow:hidden}.photo img{width:100%;height:250px;object-fit:cover}.photo span{display:block;padding:25px;font:13px Arial}.letter{text-align:left;white-space:pre-line;line-height:1.7;background:#fff9f7;border-radius:16px;padding:20px}.top{position:fixed;right:12px;top:12px}.music{border:1px solid #fff;background:#ffffffc9;color:#67354e;border-radius:20px;padding:10px}.progress{height:4px;background:#ffffff99;max-width:240px;margin:20px auto}.progress i{display:block;height:4px;background:#b94f78;transition:width .3s}@keyframes in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@keyframes flicker{to{transform:scale(1.12) rotate(5deg)}}.heart{position:fixed;bottom:-25px;animation:float 9s linear;pointer-events:none}@keyframes float{to{transform:translateY(-110vh);opacity:0}}
+/* Clickable photo effect */
+.gallery .photo img {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.gallery .photo img:hover {
+    transform: scale(1.04);
+}
+
+/* Full-screen image preview */
+#imagePreview {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#imagePreview.active {
+    display: flex;
+}
+
+#previewImage {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 12px;
+    animation: zoomIn 0.3s ease;
+}
+
+#closePreview {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+</style>
+</head>
+<body>
+    <audio id="birthdayMusic"
+       src="the_mountain-happy-birthday-508020.mp3"
+       preload="auto"
+       loop>
+</audio>
+    <div class="top"><button class="music" id="music">♫ Play music</button></div><main>
+<section class="panel active"><div class="inner">
+    <div class="eyebrow">A little surprise, made with love</div>
+    <h1>Happy Birthday,<br>Kajukaltiiiii 💗</h1><div class="cake" id="cake">
+        <span class="flame">🕯️</span>🎂
+    </div><p>Make a wish, babeeee. Tap below to blow out your candles.</p>
+    <button class="btn" id="blow">Blow the candles ✨</button>
+    <p id="wish"></p>
+    <button class="btn" id="firstNext" disabled>Continue 💕</button>
+</div>
+</section>
+<section class="panel"><div class="inner">
+    <div class="eyebrow">First, a few wishes for you</div>
+    <h2>May your year be beautiful 🌷</h2>
+    <p>Happiest birthday to my lovely and sexy Kajukaltiiiii. May all your wishes come true, may you keep smiling like this, and may every goal you set become a beautiful achievement.</p>
+    <p>May Shambhu always bless you with happiness, strength, peace, and success. Keep shining, my strong girl. You deserve all the good things life has to offer. 🫀</p>
+    <button class="btn back" data-prev>← Back</button>
+    <button class="btn" data-next>Show me your smiles 📸</button>
+</div>
+</section>
+<section class="panel"><div class="inner">
+    <div class="eyebrow">My favourite view</div>
+    <h2>A little gallery of you 🥹</h2>
+    <p>Every picture, a different reason to smile.</p>
+    <div class="gallery"><div class="photo"><img src="pics/Snapchat-201610152.jpg" alt="Photo 1" onerror="this.outerHTML='<span>Add your first picture as photos/photo1.jpg</span>'"></div>
+    <div class="photo"><img src="pics/Snapchat-613354031.jpg" alt="Photo 2" onerror="this.outerHTML='<span>Add your second picture as photos/photo2.jpg</span>'"></div>
+    <div class="photo"><img src="pics/Snapchat-599364307.jpg" alt="Photo 3" onerror="this.outerHTML='<span>Add your third picture as photos/photo3.jpg</span>'"></div>
+    <div class="photo"><img src="pics/Snapchat-1596902669.jpg" alt="Photo 4" onerror="this.outerHTML='<span>Add your fourth picture as photos/photo4.jpg</span>'"></div>
+    <div class="photo"><img src="pics/Our Sweet Memories Babeess.png" alt="Photo 5" onerror="this.outerHTML='<span>Add your fifth picture as photos/photo5.jpg</span>'" height="300" width="600"></div>
+    <div class="photo"><img src="pics/Snapchat-1608393289.jpg" alt="Photo 6" onerror="this.outerHTML='<span>Add your sixth picture as photos/photo6.jpg</span>'"></div>
+    <p>Can click img to see full size🥰😉</p>
+</div>
+<button class="btn back" data-prev>← Back</button>
+<button class="btn" data-next>One last thing… 💌</button>
+</div>
+</section>
+<section class="panel"><div class="inner">
+    <div class="eyebrow">From my heart to yours</div>
+    <h2>To my future wifeyyy 💕</h2><div class="letter">Happiest birthday to my lovely and sexy Kajukatliiii and mazi chummeshwarii 🫀
+
+    May all your wishes come true, and just like we started our sweet relationship i wish keep it like that and become my future wifeyyy. May Your future husband will be meee 😁😊😘
+
+    Ashich smile karat raha. Anytime mala avaj de, mi yeil tula hasvayla, tula support karayla — anytime, anywhere, for anything.
+
+    Khuppp gondasss sundarr disstee! Ashich tu tuze sagle life madhle goals achieve karat raha. I will be there to support you, babeeee. I just wanna love youhhh forever. 🥰😘❤️
+
+    I LOVE YOUHHHHHH SOOOOO MUCHHH, MY SECRET KEEPER, MY EMOTIONAL SUPPORT, MY LOYAL GIRL. Thanks for being in my life.
+
+    And at the end, I pray to Shambhu ki tu ashich hasat raha. Je kon tuzya life madhye negative astil tyana baher kara, and mala aani tula asach eksath theva. Be positiiiiii😁, my strong girl.
+
+    I LOVE YOU SOOOOO MUCHHH, MY BABDIIIIII! MY CHINKIIIIIII...!! 🥹❤️</div><button class="btn back" data-prev>← Back</button><button class="btn" id="restart">Replay from beginning ↻</button></div></section>
+<div class="progress"><i id="bar" style="width:25%"></i></div></main>
+<!-- Full-screen Image Preview -->
+<div id="imagePreview">
+    <button id="closePreview">&times;</button>
+    <img id="previewImage" src="" alt="Full-size photo">
+</div>
+<script>
+const panels=[...document.querySelectorAll('.panel')];let step=0;
+function show(n){step=Math.max(0,Math.min(3,n));panels.forEach((p,i)=>p.classList.toggle('active',i===step));
+document.querySelector('#bar').style.width=(step+1)*25+'%'}
+document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>show(step+1));
+document.querySelectorAll('[data-prev]').forEach(b=>b.onclick=()=>show(step-1));
+document.querySelector('#blow').onclick=()=>{document.querySelector('#cake').classList.add('blown');
+document.querySelector('#wish').textContent='Wish made? I hope it comes true. 💫';
+document.querySelector('#firstNext').disabled=false};
+document.querySelector('#firstNext').onclick=()=>show(1);
+document.querySelector('#restart').onclick=()=>{document.querySelector('#cake').classList.remove('blown');
+document.querySelector('#wish').textContent='';document.querySelector('#firstNext').disabled=true;show(0)};
+//let ctx,gain,osc,playing=false;
+//document.querySelector('#music').onclick=async()=>{if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();
+  //  gain=ctx.createGain();gain.gain.value=0;gain.connect(ctx.destination);
+    //osc=ctx.createOscillator();osc.type='sine';osc.frequency.value=261.63;
+    //osc.connect(gain);osc.start()}if(ctx.state==='suspended')await ctx.resume();
+    //playing=!playing;gain.gain.setTargetAtTime(playing?.025:0,ctx.currentTime,.15);
+    //document.querySelector('#music').textContent=playing?'♫ Pause music':'♫ Play music'};
+// Romantic background music
+const birthdayMusic = document.getElementById("birthdayMusic");
+const musicButton = document.querySelector("#music");
+
+// Attempt autoplay when the website opens
+window.addEventListener("load", async () => {
+    try {
+        await birthdayMusic.play();
+        musicButton.textContent = "♫ Pause Music";
+    } catch (error) {
+        console.log("Autoplay blocked. Waiting for user interaction.");
+        musicButton.textContent = "♫ Play Music";
+    }
+});
+
+// Music play/pause button
+musicButton.addEventListener("click", async () => {
+    if (birthdayMusic.paused) {
+        try {
+            await birthdayMusic.play();
+            musicButton.textContent = "♫ Pause Music";
+        } catch (error) {
+            console.error("Music playback failed:", error);
+        }
+    } else {
+        birthdayMusic.pause();
+        musicButton.textContent = "♫ Play Music";
+    }
+});
+setInterval(()=>{let h=document.createElement('span');
+h.className='heart';h.textContent=['♡','♥','✧','🌸'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';h.style.fontSize=(15+Math.random()*18)+'px';
+document.body.append(h);
+setTimeout(()=>h.remove(),9000)},900);
+// Click photo to open full-screen preview
+const gallery = document.querySelector('.gallery');
+const imagePreview = document.getElementById('imagePreview');
+const previewImage = document.getElementById('previewImage');
+const closePreview = document.getElementById('closePreview');
+
+gallery.addEventListener('click', function(event) {
+    if (event.target.tagName === 'IMG') {
+        previewImage.src = event.target.src;
+        imagePreview.classList.add('active');
+    }
+});
+
+// Close using the X button
+closePreview.addEventListener('click', function() {
+    imagePreview.classList.remove('active');
+});
+
+// Close by clicking outside the image
+imagePreview.addEventListener('click', function(event) {
+    if (event.target === imagePreview) {
+        imagePreview.classList.remove('active');
+    }
+});
+
+// Close using Escape key
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        imagePreview.classList.remove('active');
+    }
+});
+</script>
+</body>
+</html>
